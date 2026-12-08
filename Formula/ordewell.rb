@@ -26,23 +26,23 @@ class Ordewell < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/ordewell/ordewell/releases/download/v0.15.11/ordewell-0.15.11-darwin-arm64.tar.gz"
-      sha256 "8621b34b76605bbd11ad11c7d2c3ebc1312f84065c70d19e0016ff0a3afb3892"
+      url "https://github.com/ordewell/ordewell/releases/download/v0.16.0/ordewell-0.16.0-darwin-arm64.tar.gz"
+      sha256 "2a94820a86b446a994e7944ab276180d82ec6b2ef4ec9a188d52cc34d16804a5"
     end
     on_intel do
-      url "https://github.com/ordewell/ordewell/releases/download/v0.15.11/ordewell-0.15.11-darwin-x64.tar.gz"
-      sha256 "acf6601476175f12ae40b41592490ce085428375d0c0b94c2085f6d994ae31e1"
+      url "https://github.com/ordewell/ordewell/releases/download/v0.16.0/ordewell-0.16.0-darwin-x64.tar.gz"
+      sha256 "ae91b79a5209e935b690c0aa5cf37607d1da7a075a71f9065f9b5e43f3553ee4"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/ordewell/ordewell/releases/download/v0.15.11/ordewell-0.15.11-linux-arm64.tar.gz"
-      sha256 "612402f8bf4bb1cbf477668a1c689d0dbec1f746e5b7d9720df7e5a6fdea5759"
+      url "https://github.com/ordewell/ordewell/releases/download/v0.16.0/ordewell-0.16.0-linux-arm64.tar.gz"
+      sha256 "31a73c786c2231f9ba131f60f5755e929bbb5c36dd40f35f1942d96e26fa4cdd"
     end
     on_intel do
-      url "https://github.com/ordewell/ordewell/releases/download/v0.15.11/ordewell-0.15.11-linux-x64.tar.gz"
-      sha256 "930865ecdaafe788439b7d43ffa755f43d8745b7e3d9f00243cc7476dba47326"
+      url "https://github.com/ordewell/ordewell/releases/download/v0.16.0/ordewell-0.16.0-linux-x64.tar.gz"
+      sha256 "c511bc009979defb2e2f7450fac0e2f3b39562d21fd5874a771d3b90c68dfbba"
     end
   end
 
