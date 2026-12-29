@@ -10,9 +10,9 @@
 cask "ordewell-desktop" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.19.3"
-  sha256 arm:   "38fe66e548ecfca16feb7669c94939ef0473b8b22fc88d3b297777a2ed97f18b",
-         intel: "d5569feb9ac48c4a57362d1eb4837fc1336788e29ac8a1dd65b7234464c19212"
+  version "0.20.0"
+  sha256 arm:   "09ab04f068c6adea0330f49a18156240a8dfd66176a6b4be07ffc55f64e1f06b",
+         intel: "e1acd25bb58c7be87582f2b7e275daf14ed0c9803b0e93d896a1d39586bcd9cc"
 
   url "https://github.com/ordewell/ordewell/releases/download/v#{version}/Ordewell-#{version}-mac-#{arch}.dmg"
   name "Ordewell"
